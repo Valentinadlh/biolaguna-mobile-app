@@ -1,0 +1,42 @@
+# Build output
+/build/
+app/build/
+**/build/
+
+# Gradle cache (generated, not source)
+.gradle/
+
+# IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Local machine config — may contain API keys/paths
+local.properties
+
+# APK / AAB / DEX artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystore files
+*.jks
+*.keystore
+
+# ProGuard mapping (add back if you want to keep crash symbolication)
+proguard/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local config (machine-specific, may contain keys)
+.claude/
+
+# Python cache from skills
+**/__pycache__/
+*.pyc
+*.pyo

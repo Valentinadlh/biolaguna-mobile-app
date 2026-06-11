@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bio-Lagoon</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_add">Nueva Boya</string>
+    <string name="nav_favorites">Mis Boyas</string>
+    <string name="sensor_temperature">Temperatura</string>
+    <string name="sensor_ph">pH</string>
+    <string name="sensor_turbidity">Turbidez</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_ntu">NTU</string>
+    <string name="status_stable">Estable</string>
+    <string name="status_warning">Alerta O₂ bajo</string>
+    <string name="status_critical">O₂ Crítico</string>
+    <string name="status_offline">Sin conexión</string>
+</resources>
